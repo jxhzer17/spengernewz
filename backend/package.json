@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "directus": "directus start"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.4",
+    "directus": "^10.2.1"
+  }
+}
